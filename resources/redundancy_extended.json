@@ -1,0 +1,489 @@
+{
+  "meta": {
+    "name": "文锚扩展冗余模式库",
+    "version": "1.0.0",
+    "families": 11,
+    "total_patterns": 85,
+    "note": "命中是编辑线索，不是删除命令；保留承载真实信息的表达。"
+  },
+  "opening": {
+    "desc": "起跑式铺垫，正文开始前的信息真空",
+    "patterns": [
+      {
+        "id": "opening_01",
+        "regex": "让我们(?:一起)?(?:来看|走进|揭开|聚焦)",
+        "severity": "high"
+      },
+      {
+        "id": "opening_02",
+        "regex": "下面(?:我们)?(?:将|来)(?:详细)?(?:介绍|探讨|分析)",
+        "severity": "high"
+      },
+      {
+        "id": "opening_03",
+        "regex": "在当今(?:这个)?(?:快速|日新|变化)?(?:发展)?(?:的)?(?:时代|背景下)",
+        "severity": "high"
+      },
+      {
+        "id": "opening_04",
+        "regex": "随着(?:技术|时代|社会|经济)(?:的)?(?:不断|快速)?(?:发展|进步|变革)",
+        "severity": "medium"
+      },
+      {
+        "id": "opening_05",
+        "regex": "众所周知",
+        "severity": "medium"
+      },
+      {
+        "id": "opening_06",
+        "regex": "相信大家(?:都)?(?:知道|了解)",
+        "severity": "medium"
+      },
+      {
+        "id": "opening_07",
+        "regex": "众所周知的事实是",
+        "severity": "medium"
+      }
+    ]
+  },
+  "contrast": {
+    "desc": "假对比句式，用否定抬高后半句",
+    "patterns": [
+      {
+        "id": "contrast_01",
+        "regex": "这不是(?:简单的|一次)?(.{1,20})?而是",
+        "severity": "high"
+      },
+      {
+        "id": "contrast_02",
+        "regex": "不仅仅是(.{1,20})?更是",
+        "severity": "high"
+      },
+      {
+        "id": "contrast_03",
+        "regex": "与其说(.{1,20})?不如说",
+        "severity": "high"
+      },
+      {
+        "id": "contrast_04",
+        "regex": "不在于(.{1,20})?而在于",
+        "severity": "medium"
+      },
+      {
+        "id": "contrast_05",
+        "regex": "并非(.{1,20})?而是",
+        "severity": "medium"
+      },
+      {
+        "id": "contrast_06",
+        "regex": "不只是(.{1,20})?而且是",
+        "severity": "medium"
+      }
+    ]
+  },
+  "summary": {
+    "desc": "无信息量的收尾套话",
+    "patterns": [
+      {
+        "id": "summary_01",
+        "regex": "总而言之",
+        "severity": "high"
+      },
+      {
+        "id": "summary_02",
+        "regex": "综上所述",
+        "severity": "high"
+      },
+      {
+        "id": "summary_03",
+        "regex": "总的来说",
+        "severity": "high"
+      },
+      {
+        "id": "summary_04",
+        "regex": "总的来说来看",
+        "severity": "medium"
+      },
+      {
+        "id": "summary_05",
+        "regex": "归根结底",
+        "severity": "medium"
+      },
+      {
+        "id": "summary_06",
+        "regex": "一言以蔽之",
+        "severity": "medium"
+      },
+      {
+        "id": "summary_07",
+        "regex": "总的来说可以",
+        "severity": "medium"
+      },
+      {
+        "id": "summary_08",
+        "regex": "不难看出",
+        "severity": "medium"
+      },
+      {
+        "id": "summary_09",
+        "regex": "由此可见",
+        "severity": "medium"
+      }
+    ]
+  },
+  "emphasis": {
+    "desc": "强调性连接词，删除后信息不变",
+    "patterns": [
+      {
+        "id": "emphasis_01",
+        "regex": "值得注意的是",
+        "severity": "high"
+      },
+      {
+        "id": "emphasis_02",
+        "regex": "需要指出的是",
+        "severity": "high"
+      },
+      {
+        "id": "emphasis_03",
+        "regex": "需要强调的是",
+        "severity": "high"
+      },
+      {
+        "id": "emphasis_04",
+        "regex": "不难发现",
+        "severity": "medium"
+      },
+      {
+        "id": "emphasis_05",
+        "regex": "显而易见",
+        "severity": "medium"
+      },
+      {
+        "id": "emphasis_06",
+        "regex": "毋庸置疑",
+        "severity": "medium"
+      },
+      {
+        "id": "emphasis_07",
+        "regex": "毫无悬念",
+        "severity": "medium"
+      },
+      {
+        "id": "emphasis_08",
+        "regex": "众所周知的是",
+        "severity": "medium"
+      }
+    ]
+  },
+  "elevation": {
+    "desc": "意义拔高与宏大叙事",
+    "patterns": [
+      {
+        "id": "elevation_01",
+        "regex": "标志着(.{0,20})(?:时代|阶段|里程碑|新篇章)",
+        "severity": "high"
+      },
+      {
+        "id": "elevation_02",
+        "regex": "彰显(?:着|了)?(.{0,15})(?:追求|精神|价值|力量)",
+        "severity": "high"
+      },
+      {
+        "id": "elevation_03",
+        "regex": "开启(?:了)?(.{0,15})(?:新纪元|新篇章|新征程)",
+        "severity": "high"
+      },
+      {
+        "id": "elevation_04",
+        "regex": "书写(?:了)?(.{0,15})(?:浓墨重彩)",
+        "severity": "medium"
+      },
+      {
+        "id": "elevation_05",
+        "regex": "为(.{0,15})(?:注入|增添)(?:新的)?(?:活力|动力)",
+        "severity": "medium"
+      },
+      {
+        "id": "elevation_06",
+        "regex": "具有(?:重要|深远|重大)(?:的)?(?:意义|影响)",
+        "severity": "medium"
+      }
+    ]
+  },
+  "hype": {
+    "desc": "宣传性形容与绝对化表述",
+    "patterns": [
+      {
+        "id": "hype_01",
+        "regex": "堪称(.{0,15})(?:典范|标杆|天堂|神器)",
+        "severity": "high"
+      },
+      {
+        "id": "hype_02",
+        "regex": "完美的?(?:体验|方案|答案)",
+        "severity": "high"
+      },
+      {
+        "id": "hype_03",
+        "regex": "强大的?(?:功能|能力|性能)",
+        "severity": "high"
+      },
+      {
+        "id": "hype_04",
+        "regex": "革命性的?(?:突破|变化|升级)",
+        "severity": "medium"
+      },
+      {
+        "id": "hype_05",
+        "regex": "颠覆性的?(?:创新|改变)",
+        "severity": "medium"
+      },
+      {
+        "id": "hype_06",
+        "regex": "史无前例",
+        "severity": "medium"
+      },
+      {
+        "id": "hype_07",
+        "regex": "前所未有",
+        "severity": "medium"
+      },
+      {
+        "id": "hype_08",
+        "regex": "独一无二",
+        "severity": "medium"
+      }
+    ]
+  },
+  "vague": {
+    "desc": "模糊归因，把论断挂到不具名来源",
+    "patterns": [
+      {
+        "id": "vague_01",
+        "regex": "(?:专家|学者|人士|观察家|业内人士)(?:认为|指出|表示|称|分析)",
+        "severity": "high"
+      },
+      {
+        "id": "vague_02",
+        "regex": "据悉",
+        "severity": "high"
+      },
+      {
+        "id": "vague_03",
+        "regex": "有消息称",
+        "severity": "high"
+      },
+      {
+        "id": "vague_04",
+        "regex": "普遍认为",
+        "severity": "medium"
+      },
+      {
+        "id": "vague_05",
+        "regex": "一般认为",
+        "severity": "medium"
+      },
+      {
+        "id": "vague_06",
+        "regex": "研究(?:表明|显示)(?:，)?(?:该|这一)",
+        "severity": "medium"
+      }
+    ]
+  },
+  "jargon": {
+    "desc": "互联网黑话与抽象名词",
+    "patterns": [
+      {
+        "id": "jargon_01",
+        "regex": "赋能",
+        "severity": "high"
+      },
+      {
+        "id": "jargon_02",
+        "regex": "抓手",
+        "severity": "high"
+      },
+      {
+        "id": "jargon_03",
+        "regex": "闭环",
+        "severity": "high"
+      },
+      {
+        "id": "jargon_04",
+        "regex": "底层逻辑",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_05",
+        "regex": "顶层设计",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_06",
+        "regex": "生态(?:系统|体系)?",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_07",
+        "regex": "新(?:格局|常态|范式|动能)",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_08",
+        "regex": "高质量(?:发展)?",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_09",
+        "regex": "数字化(?:转型)?",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_10",
+        "regex": "降维打击",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_11",
+        "regex": "组合拳",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_12",
+        "regex": "路线图",
+        "severity": "medium"
+      },
+      {
+        "id": "jargon_13",
+        "regex": "护城河",
+        "severity": "medium"
+      }
+    ]
+  },
+  "filler": {
+    "desc": "冗余限定与翻译腔框架",
+    "patterns": [
+      {
+        "id": "filler_01",
+        "regex": "在(.{1,12})的情况下",
+        "severity": "high"
+      },
+      {
+        "id": "filler_02",
+        "regex": "在(.{1,12})的过程中",
+        "severity": "high"
+      },
+      {
+        "id": "filler_03",
+        "regex": "对(.{1,12})进行了",
+        "severity": "high"
+      },
+      {
+        "id": "filler_04",
+        "regex": "就(.{1,12})而言",
+        "severity": "medium"
+      },
+      {
+        "id": "filler_05",
+        "regex": "从(.{1,12})的角度来看",
+        "severity": "medium"
+      },
+      {
+        "id": "filler_06",
+        "regex": "鉴于(.{1,12})的事实",
+        "severity": "medium"
+      },
+      {
+        "id": "filler_07",
+        "regex": "由于(.{1,12})的原因",
+        "severity": "medium"
+      },
+      {
+        "id": "filler_08",
+        "regex": "事实上(?:，)?其实",
+        "severity": "medium"
+      }
+    ]
+  },
+  "rhythm": {
+    "desc": "机械排比与节奏模板",
+    "patterns": [
+      {
+        "id": "rhythm_01",
+        "regex": "首先.{0,100}其次.{0,100}最后",
+        "severity": "high"
+      },
+      {
+        "id": "rhythm_02",
+        "regex": "第一.{0,100}第二.{0,100}第三",
+        "severity": "high"
+      },
+      {
+        "id": "rhythm_03",
+        "regex": "一方面.{0,100}另一方面",
+        "severity": "high"
+      },
+      {
+        "id": "rhythm_04",
+        "regex": "既(.{1,15})又(.{1,15})还(.{1,15})",
+        "severity": "medium"
+      },
+      {
+        "id": "rhythm_05",
+        "regex": "创新.{0,6}突破.{0,6}变革",
+        "severity": "medium"
+      },
+      {
+        "id": "rhythm_06",
+        "regex": "高效.{0,6}便捷.{0,6}智能",
+        "severity": "medium"
+      }
+    ]
+  },
+  "chatbot": {
+    "desc": "对话助手残留语",
+    "patterns": [
+      {
+        "id": "chatbot_01",
+        "regex": "希望这(?:对|能).{0,10}帮助",
+        "severity": "high"
+      },
+      {
+        "id": "chatbot_02",
+        "regex": "如果您(?:还有|需要|愿意)",
+        "severity": "high"
+      },
+      {
+        "id": "chatbot_03",
+        "regex": "让我知道",
+        "severity": "high"
+      },
+      {
+        "id": "chatbot_04",
+        "regex": "我很乐意",
+        "severity": "medium"
+      },
+      {
+        "id": "chatbot_05",
+        "regex": "作为(?:一名|一个)AI",
+        "severity": "medium"
+      },
+      {
+        "id": "chatbot_06",
+        "regex": "根据我的(?:训练|知识)",
+        "severity": "medium"
+      },
+      {
+        "id": "chatbot_07",
+        "regex": "请注意.{0,15}仅供参考",
+        "severity": "medium"
+      },
+      {
+        "id": "chatbot_08",
+        "regex": "以上(?:就是|是我的)",
+        "severity": "medium"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "version": "3.0.0",
+    "note": "明文词表，单一数据源。编辑本文件后重跑 scripts/_gen_multilang.py。",
+    "languages": [
+      "zh-CN",
+      "zh-TW",
+      "en",
+      "ja"
+    ]
+  },
+  "zh-CN": [
+    "值得注意的是",
+    "总而言之",
+    "赋能",
+    "闭环",
+    "首先其次最后",
+    "彰显",
+    "标志着",
+    "在当今"
+  ],
+  "zh-TW": [
+    "值得注意的是",
+    "總而言之",
+    "首先其次最後",
+    "彰顯",
+    "標誌著",
+    "在當今",
+    "隨著時代",
+    "不容置疑"
+  ],
+  "en": [
+    "delve",
+    "in today's world",
+    "it is worth noting",
+    "landscape",
+    "tapestry",
+    "testament",
+    "pivotal",
+    "seamless",
+    "moreover",
+    "furthermore",
+    "underscores",
+    "not just",
+    "game-changer",
+    "foster",
+    "leverage",
+    "in the world of",
+    "it's worth noting"
+  ],
+  "ja": [
+    "総じて言えば",
+    "今日では",
+    "近年では",
+    "重要なのは",
+    "まず第一に",
+    "結論として",
+    "幅広い",
+    "时代の変化"
+  ]
+}
